@@ -1,0 +1,26 @@
+Build failed:
+[14-Jan-2026 3:22:34 PM, E:\Path of Exile\POE Tool\ExileApi\Plugins\Source\AutoPOE\Main.cs(25, 18)] CS0101: The namespace 'AutoPOE.Logic.Actions' already contains a definition for 'ExploreAction'
+[14-Jan-2026 3:22:34 PM, E:\Path of Exile\POE Tool\ExileApi\Plugins\Source\AutoPOE\Core.cs(49, 23)] CS0246: The type or namespace name 'Main' could not be found (are you missing a using directive or an assembly reference?)
+[14-Jan-2026 3:22:34 PM, E:\Path of Exile\POE Tool\ExileApi\Plugins\Source\AutoPOE\Core.cs(67, 13)] CS0246: The type or namespace name 'Main' could not be found (are you missing a using directive or an assembly reference?)
+[14-Jan-2026 3:22:34 PM, E:\Path of Exile\POE Tool\ExileApi\Plugins\Source\AutoPOE\Main.cs(100, 45)] CS0111: Type 'ExploreAction' already defines a member called 'Tick' with the same parameter types
+[14-Jan-2026 3:22:34 PM, E:\Path of Exile\POE Tool\ExileApi\Plugins\Source\AutoPOE\Main.cs(144, 34)] CS0111: Type 'ExploreAction' already defines a member called 'CheckDeathOrWinCondition' with the same parameter types
+[14-Jan-2026 3:22:34 PM, E:\Path of Exile\POE Tool\ExileApi\Plugins\Source\AutoPOE\Main.cs(189, 34)] CS0111: Type 'ExploreAction' already defines a member called 'HandleUltimatumOverlay' with the same parameter types
+[14-Jan-2026 3:22:34 PM, E:\Path of Exile\POE Tool\ExileApi\Plugins\Source\AutoPOE\Main.cs(231, 28)] CS0111: Type 'ExploreAction' already defines a member called 'ScanThreeUltimatumOptions' with the same parameter types
+[14-Jan-2026 3:22:34 PM, E:\Path of Exile\POE Tool\ExileApi\Plugins\Source\AutoPOE\Main.cs(254, 28)] CS0111: Type 'ExploreAction' already defines a member called 'SelectBestOptionAndConfirm' with the same parameter types
+[14-Jan-2026 3:22:34 PM, E:\Path of Exile\POE Tool\ExileApi\Plugins\Source\AutoPOE\Main.cs(300, 30)] CS0111: Type 'ExploreAction' already defines a member called 'ReadGlobalTooltip' with the same parameter types
+[14-Jan-2026 3:22:34 PM, E:\Path of Exile\POE Tool\ExileApi\Plugins\Source\AutoPOE\Main.cs(333, 24)] CS0111: Type 'ExploreAction' already defines a member called 'ValidateAndCleanLine' with the same parameter types
+[14-Jan-2026 3:22:34 PM, E:\Path of Exile\POE Tool\ExileApi\Plugins\Source\AutoPOE\Main.cs(349, 22)] CS0111: Type 'ExploreAction' already defines a member called 'ExtractTextDeep' with the same parameter types
+[14-Jan-2026 3:22:34 PM, E:\Path of Exile\POE Tool\ExileApi\Plugins\Source\AutoPOE\Main.cs(371, 22)] CS0111: Type 'ExploreAction' already defines a member called 'IsUltimatumOverlayVisible' with the same parameter types
+[14-Jan-2026 3:22:34 PM, E:\Path of Exile\POE Tool\ExileApi\Plugins\Source\AutoPOE\Main.cs(381, 24)] CS0111: Type 'ExploreAction' already defines a member called 'FindBestEntity' with the same parameter types
+[14-Jan-2026 3:22:34 PM, E:\Path of Exile\POE Tool\ExileApi\Plugins\Source\AutoPOE\Main.cs(390, 22)] CS0111: Type 'ExploreAction' already defines a member called 'IsValidMonster' with the same parameter types
+[14-Jan-2026 3:22:34 PM, E:\Path of Exile\POE Tool\ExileApi\Plugins\Source\AutoPOE\Main.cs(397, 27)] CS0111: Type 'ExploreAction' already defines a member called 'ApplyZigzag' with the same parameter types
+[14-Jan-2026 3:22:34 PM, E:\Path of Exile\POE Tool\ExileApi\Plugins\Source\AutoPOE\Main.cs(407, 22)] CS0111: Type 'ExploreAction' already defines a member called 'MoveCursorToPos' with the same parameter types
+[14-Jan-2026 3:22:34 PM, E:\Path of Exile\POE Tool\ExileApi\Plugins\Source\AutoPOE\Main.cs(413, 28)] CS0111: Type 'ExploreAction' already defines a member called 'TryPressW' with the same parameter types
+[14-Jan-2026 3:22:34 PM, E:\Path of Exile\POE Tool\ExileApi\Plugins\Source\AutoPOE\Main.cs(421, 22)] CS0111: Type 'ExploreAction' already defines a member called 'IsRare' with the same parameter types
+[14-Jan-2026 3:22:34 PM, E:\Path of Exile\POE Tool\ExileApi\Plugins\Source\AutoPOE\Main.cs(422, 22)] CS0111: Type 'ExploreAction' already defines a member called 'IsUnique' with the same parameter types
+[14-Jan-2026 3:22:34 PM, E:\Path of Exile\POE Tool\ExileApi\Plugins\Source\AutoPOE\Main.cs(424, 22)] CS0111: Type 'ExploreAction' already defines a member called 'ShouldIgnoreTarget' with the same parameter types
+[14-Jan-2026 3:22:34 PM, E:\Path of Exile\POE Tool\ExileApi\Plugins\Source\AutoPOE\Main.cs(432, 22)] CS0111: Type 'ExploreAction' already defines a member called 'UpdateUltimatumState' with the same parameter types
+[14-Jan-2026 3:22:34 PM, E:\Path of Exile\POE Tool\ExileApi\Plugins\Source\AutoPOE\Main.cs(438, 62)] CS0111: Type 'ExploreAction' already defines a member called 'SetCursorPos' with the same parameter types
+[14-Jan-2026 3:22:34 PM, E:\Path of Exile\POE Tool\ExileApi\Plugins\Source\AutoPOE\Main.cs(439, 62)] CS0111: Type 'ExploreAction' already defines a member called 'mouse_event' with the same parameter types
+[14-Jan-2026 3:22:34 PM, E:\Path of Exile\POE Tool\ExileApi\Plugins\Source\AutoPOE\Main.cs(442, 22)] CS0111: Type 'ExploreAction' already defines a member called 'ClickAtPosition' with the same parameter types
+[14-Jan-2026 3:22:34 PM, E:\Path of Exile\POE Tool\ExileApi\Plugins\Source\AutoPOE\Main.cs(449, 21)] CS0111: Type 'ExploreAction' already defines a member called 'Render' with the same parameter types
